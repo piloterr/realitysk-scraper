@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/realitysk/property")
-uri.query = URI.encode_www_form('query' => 'https://www.reality.sk/pozemky/na-predaj-pravidelny-obdlznikovy-pozemok-s-vymerou-404-m2-v-obci-velky-biel-priamo-pri-bielskom-jazere/JuOWhZ3wvmS/')
+uri.query = URI.encode_www_form('query' => 'https://www.reality.sk/byty/prakticky-rieseny-3-izbovy-byt-67-m2-loggia-a-pivnica-topolcianska-petrzalka-pri-drazdiaku/JuyUYkukF3_/')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

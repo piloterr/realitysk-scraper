@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://www.reality.sk/pozemky/na-predaj-pravidelny-obdlznikovy-pozemok-s-vymerou-404-m2-v-obci-velky-biel-priamo-pri-bielskom-jazere/JuOWhZ3wvmS/");
+    "query=" + Uri.EscapeDataString("https://www.reality.sk/byty/prakticky-rieseny-3-izbovy-byt-67-m2-loggia-a-pivnica-topolcianska-petrzalka-pri-drazdiaku/JuyUYkukF3_/");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/realitysk/property?" + query);
 var body = await response.Content.ReadAsStringAsync();

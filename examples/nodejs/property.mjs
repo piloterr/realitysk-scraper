@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node property.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.reality.sk/pozemky/na-predaj-pravidelny-obdlznikovy-pozemok-s-vymerou-404-m2-v-obci-velky-biel-priamo-pri-bielskom-jazere/JuOWhZ3wvmS/",
+  "query": "https://www.reality.sk/byty/prakticky-rieseny-3-izbovy-byt-67-m2-loggia-a-pivnica-topolcianska-petrzalka-pri-drazdiaku/JuyUYkukF3_/",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/realitysk/property?${params}`, {
